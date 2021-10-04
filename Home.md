@@ -1,0 +1,1 @@
+This wiki will serve as the documentation for Team 5881 Tungsteel's 2021-22 season. All code documentation will be stored here, as well as possibly important information about the physical robot.
