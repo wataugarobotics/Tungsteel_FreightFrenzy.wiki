@@ -30,7 +30,6 @@ Although a system may sound more important than a subsystem, in reality it isn't
 
 ```java
 public class Robot {
-    HardwareMap hwMap;
     public Drivetrain tank;
     public Robot(HardwareMap hwMap){
         tank = new Drivetrain(hwMap);
