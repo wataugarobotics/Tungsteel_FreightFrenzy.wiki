@@ -8,6 +8,7 @@ Try to take the code from the  branch and change it so that it works with angle 
 
 ## Relevant Resources:
 * [Helpful resource](https://seamonsters-2605.github.io/archive/mecanum/) for visualizing the mecanum drivetrain, and the math to convert angles into wheel power levels.
+* A brief overview of the [[Code Organization Scheme]]
 * Relevant math functions and variables
    * `Math.PI` returns π
    * `Math.abs(double a)` returns the absolute value of a
