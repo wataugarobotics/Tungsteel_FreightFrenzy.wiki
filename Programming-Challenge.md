@@ -18,3 +18,9 @@ Try to take the code from the  branch and change it so that it works with angle 
    * `Math.toDegrees(double angRad)` returns the degree measurement of angRad radians
    * `Math.toRadians(double angDeg)` returns the radidan measurement of angDeg degrees
    * That should more than cover any unusual math operations you may need to use, but if you need something else you can probably find it looking [here](https://docs.oracle.com/javase/7/docs/api/java/lang/Math.html)
+## Buttons
+For this challenge, you will need to know how to use buttons on the gamepad. The following is a simple code snippet that shows an example of how you might use a button.
+```java
+if(gamepad1.a){ // In English: "If a is pressed do..."
+    //".... whatever code should run while a is pressed"
+}
